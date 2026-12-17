@@ -1,0 +1,6 @@
+cell-tour
+Cell_GPT-x86_64.AppImage
+AppDir/
+llama.cpp/
+linuxdeploy
+*.o
